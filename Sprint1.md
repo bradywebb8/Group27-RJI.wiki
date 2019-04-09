@@ -1,1 +1,6 @@
-Welcome to the Group27-RJI wiki!
+Sprint 1 
+
+Link to environment:
+
+Link to ERD:
+
