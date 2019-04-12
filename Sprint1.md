@@ -18,7 +18,6 @@
       * The program will be hosted on a local machine and will send back pictures deemed "good".
 ![ERD](./ER Diagram.png)
 
-
 ## **Files**
 ### **User Interface Files**
 
