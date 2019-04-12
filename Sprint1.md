@@ -16,7 +16,7 @@
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
       * The user will connect to our server and send in images to be sent to the learning program.
       * The program will be hosted on a local machine and will send back pictures deemed "good".
-![](https://www.draw.io/?state=%7B%22folderId%22:%220ADr1k6tyKxbLUk9PVA%22,%22action%22:%22create%22,%22userId%22:%22115116639046368943231%22%7D#G1cQ-L_bYXsnz5QFBCoXS3YSCgjwFecq6F)
+![ERD](./desktop/Untitled Diagram-3.png)
 
 
 ## **Files**
