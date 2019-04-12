@@ -25,4 +25,5 @@
 1. Python
 2. Tensorflow Library
 3. Team Experience
- * This is the first time any of us have used Python.
+      * This is the first time any of us have used Python.
+      * 
