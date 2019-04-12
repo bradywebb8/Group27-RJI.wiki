@@ -19,6 +19,7 @@
 [[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/ERDiagram.png|alt=erd]]
 
 ## **Files**
+Link to Python scripts and images of the scripts in PyCharm: https://drive.google.com/drive/folders/1icd3XNzRRMUfb0EC__DOZS9AK2AtAVj2
 ### **User Interface Files**
 
 ## **Languages Used and Team Experience**
