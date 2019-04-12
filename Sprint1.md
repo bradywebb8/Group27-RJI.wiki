@@ -2,6 +2,10 @@
 
 **Link to environment:** 
 
+## **Functional Requirements**
+1. Use Case Sort Photos
+
+
 ## **ERD**
 
 ## **Files**
