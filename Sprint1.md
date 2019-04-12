@@ -21,7 +21,7 @@
 ## **Files**
 Link to Python scripts and images of the scripts in PyCharm: https://drive.google.com/drive/folders/1icd3XNzRRMUfb0EC__DOZS9AK2AtAVj2
 
-## **Explanation
+## Explanation
 Tensorflow is a library whose functions and objects are equipped to assess images and recognize patterns by learning from a training set of preselected images. The initial version of our implementation will sort based on one parameter (ie Dark / Light) and will (hopefully) be expanded to a range of parameters (ie Blurry / Clear, Balance / Unbalanced Composition, etc).
 
 ### **User Interface Files**
