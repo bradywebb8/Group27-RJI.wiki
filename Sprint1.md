@@ -16,7 +16,7 @@
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
       * The user will connect to our server and send in images to be sent to the learning program.
       * The program will be hosted on a local machine and will send back pictures deemed "good".
-![ERD](./ERDiagram.png)
+![ERD](./images/ERDiagram.png)
 
 ## **Files**
 ### **User Interface Files**
