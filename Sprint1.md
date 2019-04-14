@@ -30,8 +30,8 @@ Link to Python scripts and images of the scripts in PyCharm:
 [[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%203.png]]
 
 Here is the link to our python scripts on our GitHub:
-PythonCode/DataSetGenerator.py
-PythonCode/NetworkBuilder.py
+
+[https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py)
 
 ### **User Interface Files**
 
