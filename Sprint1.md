@@ -25,7 +25,7 @@
 ## **Files**
 Link to Python scripts and images of the scripts in PyCharm: 
       * This is a lot of our code for our learning algorithm along with our stubs
-[[(https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%201.png)]]
+[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%201.png]]
 [[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%202.png]]
 [[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%203.png]]
 ### **User Interface Files**
