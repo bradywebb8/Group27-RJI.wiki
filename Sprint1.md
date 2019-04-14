@@ -23,14 +23,18 @@
 [[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/ERDiagram.png|alt=erd]]
 
 ## **Files**
-Link to Python scripts and images of the scripts in PyCharm: https://drive.google.com/drive/folders/1icd3XNzRRMUfb0EC__DOZS9AK2AtAVj2
+Link to Python scripts and images of the scripts in PyCharm: 
+      * This is a lot of our code for our learning algorithm along with our stubs
+https://drive.google.com/drive/folders/1icd3XNzRRMUfb0EC__DOZS9AK2AtAVj2
 
 ### **User Interface Files**
 
 ## **Languages Used and Team Experience**
 1. Python
-2. Tensorflow Library
+2. Flask
+      * Flask is a micro web framework that does not use any libraries and uses python so it is how we have our server running through Amazons EC2.
+3. Tensorflow Library
       * Tensorflow is a library whose functions and objects are equipped to assess images and recognize patterns by learning from a training set of preselected images. The initial version of our implementation will sort based on one parameter (ie Dark / Light) and will (hopefully) be expanded to a range of parameters (ie Blurry / Clear, Balanced / Unbalanced Composition, etc).
-3. Team Experience
-      * This is the first time any of us have used Python.
+4. Team Experience
+      * This is the first time any of us have used Python and a lot of the things we are using so it has been a very new learning experience in this area.
       * 
