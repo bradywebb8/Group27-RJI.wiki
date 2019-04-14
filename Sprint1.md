@@ -11,6 +11,10 @@
       * The user shall be able to choose a folder of photos they wish to be sorted by the program.
       * The system shall examine each photo and sort them into "good" and "bad" folders based on what it had learned from the example photos.
       * The user shall be able to see and access the "good" and "bad" folders.
+3. Use Case of sorted photos to Editor
+      * After the photographer has the output from the algorithm he can download them from the server
+      * He can then take the photos in that folder and deliver them to the editor
+      * He can also take the bad photos and move them to the trash to not be used anymore
 
 ## **ERD**
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
