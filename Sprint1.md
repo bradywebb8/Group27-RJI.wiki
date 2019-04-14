@@ -2,6 +2,8 @@
 
 **Link to our environment:** 
 
+ec2-3-84-44-255.compute-1.amazonaws.com
+
 ## **Functional Requirements**
 1. Use Case Teach Program
       * Before sorting photos, the user shall be able to choose a folder of photos they have designated as "good" and present them to the program.
