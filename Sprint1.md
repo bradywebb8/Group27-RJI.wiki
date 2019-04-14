@@ -1,6 +1,6 @@
 # **Sprint 1**
 
-**Link to environment:** 
+**Link to our environment:** 
 
 ## **Functional Requirements**
 1. Use Case Teach Program
@@ -25,8 +25,9 @@
 ## **Files**
 Link to Python scripts and images of the scripts in PyCharm: 
       * This is a lot of our code for our learning algorithm along with our stubs
-https://drive.google.com/drive/folders/1icd3XNzRRMUfb0EC__DOZS9AK2AtAVj2
-
+[[(https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%201.png)]]
+[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%202.png]]
+[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%203.png]]
 ### **User Interface Files**
 
 ## **Languages Used and Team Experience**
