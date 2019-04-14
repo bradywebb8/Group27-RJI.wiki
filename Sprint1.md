@@ -32,6 +32,7 @@ Link to Python scripts and images of the scripts in PyCharm:
 Here is the link to our python scripts on our GitHub:
 
 [https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py)
+[https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/DataSetGenerator.py](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/DataSetGenerator.py)
 
 ### **User Interface Files**
 
