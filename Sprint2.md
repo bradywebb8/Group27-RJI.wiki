@@ -35,17 +35,21 @@ ec2-3-84-44-255.compute-1.amazonaws.com
       * We have changed from using tensor flow to using OpenCV and analyzing histograms of the photos
 
 ## **Files**
-Link to Python scripts and images of the scripts in PyCharm: 
-      * This is a lot of our code for our learning algorithm along with our stubs
-[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%201.png]]
-[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%202.png]]
-[[https://github.com/bradywebb8/Group27-RJI/blob/master/Images/image%20recognition%20code%203.png]]
-
 Here is the link to our python scripts on our GitHub:
 
-[https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/NetworkBuilder.py)
-[https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/DataSetGenerator.py](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/DataSetGenerator.py)
+This is our main python script that runs on the server and connects to our different HTML forms that handle uploading and displaying images
+[Python Script](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/application.py)
 
+Here are the links to our various HTML forums on GitHub:
+
+This is our upload form that handles the uploading of images to our server. These images once uploaded are stored in a directory called images that we can see on the server side. Right now we are trying to come up with a way to access these pictures in the server and run the required analysis on them to give them a ranking.
+[Upload.html File](https://github.com/bradywebb8/Group27-RJI/blob/master/HtmlCode/upload.html)
+
+This is our gallery form that is trying to display the images uploaded. Right now we are running into the problem of resizing the images to be displayed and how to display more than one image. You can upload multiple images at a time, but it will only display one of the uploaded images.
+[Gallery.html File](https://github.com/bradywebb8/Group27-RJI/blob/master/HtmlCode/gallery.html)
+
+This is a simple complete form that verifies that the selected images were uploaded.
+[Complete.html File](https://github.com/bradywebb8/Group27-RJI/blob/master/HtmlCode/complete.html)
 ### **User Interface Files**
 
 ## **Languages Used and Team Experience**
@@ -58,8 +62,8 @@ Here is the link to our python scripts on our GitHub:
 
 4. Switch from Tensorflow to OpenCV and Matplotlib Histogram Analysis
 
-      * Initially we had a Tensorflow setup to train images based on characteristics from a training set. We planned to train it to recognize blurry, too dark / light, opaque, etc images. This comes at the cost of processing power and immense time spent training (if done on even a robust desktop computer). It also required a special environment of Python 3.6 to be setup which wasn’t portable and easily testable.
+      * Initially we had a Tensorflow setup to train images based on characteristics from a training set. We planned to train it to recognize blurry, too dark/light, opaque, etc images. This comes at the cost of processing power and immense time spent training (if done on even a robust desktop computer). It also required a special environment of Python 3.6 to be set up which wasn’t portable and easily testable.
 
-      * Therefore we opted to use the python libraries opencv and Matplotlib to generate histograms of the pictures.
+      * Therefore we opted to use the python libraries OpenCV and Matplotlib to generate histograms of the pictures.
 
-      * Based on the difference of pixel frequency across the channels of color in the picture, they will be rated on blur level. This is alleviates computational and storage needs on our end, and allows us to get a finished product working. Of course, it will be able to catch if images are blatantly poor, such as if they’re mostly a solid color with hardly any variance between channels’ pixel counts. It will assign a tag to the JPEG’s metadata to correspond to the blur level.
+      * Based on the difference of pixel frequency across the channels of color in the picture, they will be rated on blur level. This alleviates computational and storage needs on our end and allows us to get a finished product working. Of course, it will be able to catch if images are blatantly poor, such as if they’re mostly solid color with hardly any variance between channels’ pixel counts. It will assign a tag to the JPEG’s metadata to correspond to the blur level.
