@@ -50,8 +50,14 @@ Here is the link to our python scripts on our GitHub:
 1. Python
 2. Flask
       * Flask is a micro web framework that does not use any libraries and uses python so it is how we have our server running through Amazons EC2.
-3. Tensorflow Library
-      * Tensorflow is a library whose functions and objects are equipped to assess images and recognize patterns by learning from a training set of preselected images. The initial version of our implementation will sort based on one parameter (ie Dark / Light) and will (hopefully) be expanded to a range of parameters (ie Blurry / Clear, Balanced / Unbalanced Composition, etc).
-4. Team Experience
+
+3. Team Experience
       * This is the first time any of us have used Python and a lot of the things we are using so it has been a very new learning experience in this area.
-      * 
+
+4. Switch from Tensorflow to OpenCV and Matplotlib Histogram Analysis
+
+      * Initially we had a Tensorflow setup to train images based on characteristics from a training set. We planned to train it to recognize blurry, too dark / light, opaque, etc images. This comes at the cost of processing power and immense time spent training (if done on even a robust desktop computer). It also required a special environment of Python 3.6 to be setup which wasn’t portable and easily testable.
+
+Therefore we opted to use the python libraries opencv and Matplotlib to generate histograms of the pictures.
+
+Based on the difference of pixel frequency across the channels of color in the picture, they will be rated on blur level. This is alleviates computational and storage needs on our end, and allows us to get a finished product working. Of course, it will be able to catch if images are blatantly poor, such as if they’re mostly a solid color with hardly any variance between channels’ pixel counts. It will assign a tag to the JPEG’s metadata to correspond to the blur level.
