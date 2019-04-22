@@ -27,10 +27,12 @@ ec2-3-84-44-255.compute-1.amazonaws.com
 [Use Case of sorted photos to Editor](https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Use%20Case%20of%20Photographer%20and%20editor%20relationship.png)
 
 ## **ERD**
+![ERD](https://github.com/bradywebb8/Group27-RJI/blob/master/Images/Updated%20ERD.png)
+
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
       * The user will connect to our server and send in images to be sent to the learning program.
       * The program will be hosted on a local machine and will send back pictures deemed "good".
-![ERD](https://github.com/bradywebb8/Group27-RJI/blob/master/Images/Updated%20ERD.png)
+      * We have changed from using tensor flow to using OpenCV and analyzing histograms of the photos
 
 ## **Files**
 Link to Python scripts and images of the scripts in PyCharm: 
