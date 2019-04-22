@@ -58,6 +58,6 @@ Here is the link to our python scripts on our GitHub:
 
       * Initially we had a Tensorflow setup to train images based on characteristics from a training set. We planned to train it to recognize blurry, too dark / light, opaque, etc images. This comes at the cost of processing power and immense time spent training (if done on even a robust desktop computer). It also required a special environment of Python 3.6 to be setup which wasn’t portable and easily testable.
 
-Therefore we opted to use the python libraries opencv and Matplotlib to generate histograms of the pictures.
+      * Therefore we opted to use the python libraries opencv and Matplotlib to generate histograms of the pictures.
 
-Based on the difference of pixel frequency across the channels of color in the picture, they will be rated on blur level. This is alleviates computational and storage needs on our end, and allows us to get a finished product working. Of course, it will be able to catch if images are blatantly poor, such as if they’re mostly a solid color with hardly any variance between channels’ pixel counts. It will assign a tag to the JPEG’s metadata to correspond to the blur level.
+      * Based on the difference of pixel frequency across the channels of color in the picture, they will be rated on blur level. This is alleviates computational and storage needs on our end, and allows us to get a finished product working. Of course, it will be able to catch if images are blatantly poor, such as if they’re mostly a solid color with hardly any variance between channels’ pixel counts. It will assign a tag to the JPEG’s metadata to correspond to the blur level.
