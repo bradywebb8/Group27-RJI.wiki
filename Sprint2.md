@@ -30,7 +30,7 @@ ec2-3-84-44-255.compute-1.amazonaws.com
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
       * The user will connect to our server and send in images to be sent to the learning program.
       * The program will be hosted on a local machine and will send back pictures deemed "good".
-![ERD](Images/Updated ERD.png)
+![ERD](https://github.com/bradywebb8/Group27-RJI/blob/master/Images/Updated%20ERD.png)
 
 ## **Files**
 Link to Python scripts and images of the scripts in PyCharm: 
