@@ -10,21 +10,21 @@ ec2-3-84-44-255.compute-1.amazonaws.com
       * The system shall go through each of the photos selected and find patterns among them.
       * The user shall get confirmation that the system has finished learning from the selected photos.
 
-[https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Algorithm%20learns%20pictures%20as%20good%20or%20bad.png](Use Case Teach Program)
+[Use Case Teach Program](https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Algorithm%20learns%20pictures%20as%20good%20or%20bad.png)
 
 2. Use Case Sort Photos
       * The user shall be able to choose a folder of photos they wish to be sorted by the program.
       * The system shall examine each photo and sort them into "good" and "bad" folders based on what it had learned from the example photos.
       * The user shall be able to see and access the "good" and "bad" folders.
 
-[https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Algorithm%20Classification.png](Use Case Sort Photos)
+[Use Case Sort Photos](https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Algorithm%20Classification.png)
 
 3. Use Case of sorted photos to Editor
       * After the photographer has the output from the algorithm he can download them from the server
       * He can then take the photos in that folder and deliver them to the editor
       * He can also take the bad photos and move them to the trash to not be used anymore
 
-[https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Use%20Case%20of%20Photographer%20and%20editor%20relationship.png](Use Case of sorted photos to Editor)
+[Use Case of sorted photos to Editor](https://github.com/bradywebb8/Group27-RJI/blob/master/UseCaseDiagrams/Use%20Case%20of%20Photographer%20and%20editor%20relationship.png)
 
 ## **ERD**
       * We are not going to use a database for our project so have created an ER diagram of how the data moves.
