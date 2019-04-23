@@ -29,7 +29,7 @@ ec2-3-84-44-255.compute-1.amazonaws.com
 ## **ERD**
 ![ERD](https://github.com/bradywebb8/Group27-RJI/blob/master/Images/Updated%20ERD.png)
 
-We are not going to use a database for our project so have created an ER diagram of how the data moves.
+We are in the process of trying to add a database to our program that will hold the names of pictures and their scores.
 
 The user will connect to our server and send in images to be sent to the learning program.
 
