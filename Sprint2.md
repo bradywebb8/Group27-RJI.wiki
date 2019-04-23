@@ -43,6 +43,8 @@ Here is the link to our python scripts on our GitHub:
 This is our main python script that runs on the server and connects to our different HTML forms that handle uploading and displaying images
 [Python Script](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/application.py)
 
+This is the test code that we have been using to make sure we can connect to the database: [Connect to Database](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/db_connect.py)
+
 Here are the links to our various HTML forums on GitHub:
 
 This is our upload form that handles the uploading of images to our server. These images once uploaded are stored in a directory called images that we can see on the server side. Right now we are trying to come up with a way to access these pictures in the server and run the required analysis on them to give them a ranking.
@@ -53,6 +55,7 @@ This is our gallery form that is trying to display the images uploaded. Right no
 
 This is a simple complete form that verifies that the selected images were uploaded.
 [Complete.html File](https://github.com/bradywebb8/Group27-RJI/blob/master/HtmlCode/complete.html)
+
 ### **User Interface Files**
 
 ## **Languages Used and Team Experience**
