@@ -45,6 +45,9 @@ This is our main python script that runs on the server and connects to our diffe
 
 This is the test code that we have been using to make sure we can connect to the database: [Connect to Database](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/db_connect.py)
 
+The histogram analysis python script is set up and can compute standard deviations across color channels of pictures to determine if they are blurry or poor in quality. It is in the testing stage and will receive more modification to be more precise.
+[Picture Analysis](https://github.com/bradywebb8/Group27-RJI/blob/master/PythonCode/test4.py)
+
 Here are the links to our various HTML forums on GitHub:
 
 This is our upload form that handles the uploading of images to our server. These images once uploaded are stored in a directory called images that we can see on the server side. Right now we are trying to come up with a way to access these pictures in the server and run the required analysis on them to give them a ranking.
