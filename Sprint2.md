@@ -2,7 +2,7 @@
 
 **Link to our environment:** 
 
-ec2-3-84-44-255.compute-1.amazonaws.com
+[Our Server Page](ec2-3-84-44-255.compute-1.amazonaws.com)
 
 ## **Functional Requirements**
 1. Use Case Teach Program
