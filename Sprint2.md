@@ -60,8 +60,11 @@ This is a simple complete form that verifies that the selected images were uploa
 2. Flask
       * Flask is a micro web framework that does not use any libraries and uses python so it is how we have our server running through Amazons EC2.
 
-3. Team Experience
-      * This is the first time any of us have used Python and a lot of the things we are using so it has been a very new learning experience in this area.
+3. Problems we have run into
+      * We are having problems figuring out a way of scoring the images we have on our server. We started with Tensorflow and that became way too complex for what we were doing. We had to scrap that entire idea and explore new ideas. 
+      * Our biggest part of our diagram that is causing problems is our actual algorithm to rank the photos. We are using python and are struggling on finding something simplistic enough in nature to use on our small ec2 server.
+      * We are trying to use a histogram analysis of photos to compare photos to one another, but we are just now starting to use these and don't have a tone of info on them.
+      * Something we think that could be useful is a lot of groups are using python so if anyone knew of any good python code that takes in a folder of images and it knew how to look at these photos in a useful manner. Also, help on just general python knowledge could help.
 
 4. Switch from Tensorflow to OpenCV and Matplotlib Histogram Analysis
 
