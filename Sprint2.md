@@ -3,7 +3,6 @@
 **Link to our environment:** 
 
 [Our Server Page](ec2-3-84-44-255.compute-1.amazonaws.com)
-[Test](https://www.google.com/search?client=safari&rls=en&biw=1440&bih=814&ei=vlK7XJahEI38tAXbo5qICA&q=how+to+use+opencv+to+upload+photos+to+a+server&oq=how+to+use+opencv+to+upload+photos+to+a+server&gs_l=psy-ab.3...5891.16958..17090...0.0..0.132.2953.16j13......0....1..gws-wiz.......0i71j0j0i22i30j33i22i29i30j33i299j33i160.kZonc6H6d4E)
 
 ## **Functional Requirements**
 1. Use Case Teach Program
